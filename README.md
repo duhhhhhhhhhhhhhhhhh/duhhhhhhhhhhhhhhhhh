@@ -1,7 +1,8 @@
 ##
 
+<p align="center">
 <img width="498" height="280" alt="what-if-they-do" src="https://github.com/user-attachments/assets/a4634af6-f8c6-47ec-98e8-8bc31250404a" />
-
+</p>
 <!--
 **duhhhhhhhhhhhhhhhhh/duhhhhhhhhhhhhhhhhh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
